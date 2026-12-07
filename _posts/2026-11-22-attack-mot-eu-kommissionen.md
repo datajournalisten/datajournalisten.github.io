@@ -3,6 +3,8 @@ layout: post
 title: "Cyberattack mot EU-kommissionen"
 permalink: /cyberattack-mot-eu-kommissionen
 excerpt: EU-kommissionen ska ha utsatts för en omfattande cyberattack. Det rapporterar den digitala tidskriften Politico.
+tag: cyberattacker
+author: Datajournalisten
 ---
 
 # Cyberattack mot EU-kommissione
