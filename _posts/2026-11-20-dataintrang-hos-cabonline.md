@@ -1,7 +1,7 @@
 ---
-layout: page
+layout: post
 title: "Dataintrång hos Cabonline"
-permalink: /dataintrang.hos-cabonline
+permalink: /dataintrang-hos-cabonline
 excerpt: Kunder till taxibokningsföretag Cabonline kan ha fått sina uppgifter stulna, rapporterar SVT.
 ---
 
